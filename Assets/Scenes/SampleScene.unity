@@ -568,6 +568,7 @@ GameObject:
   - component: {fileID: 239061713}
   - component: {fileID: 239061717}
   - component: {fileID: 239061718}
+  - component: {fileID: 239061719}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -763,6 +764,21 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &239061719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239061712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6bb20e9942fe3d4580fe2bafd0f5dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  templateData: {fileID: 11400000, guid: 2eaf4d3c93493a74c9fb38239a033e1c, type: 2}
+  characterData: {fileID: 0}
+  isCritical: 0
 --- !u!1 &246030606
 GameObject:
   m_ObjectHideFlags: 0
@@ -920,6 +936,7 @@ GameObject:
   - component: {fileID: 300767019}
   - component: {fileID: 300767020}
   - component: {fileID: 300767021}
+  - component: {fileID: 300767022}
   m_Layer: 7
   m_Name: player
   m_TagString: Untagged
@@ -1120,6 +1137,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &300767022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 300767014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6bb20e9942fe3d4580fe2bafd0f5dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  templateData: {fileID: 11400000, guid: a15e5adf815106f409fd2eb3ad007722, type: 2}
+  characterData: {fileID: 0}
+  isCritical: 0
 --- !u!4 &309841729 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4090714022255071814, guid: e4265f482c623314397e9b497cb20c2f, type: 3}
